@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Custom Flyer Printing — Design &amp; Print | PRIME Studio</title>
+  <link rel="stylesheet" href="design-system/tokens.css?v=8" />
+  <link rel="stylesheet" href="design-system/components.css?v=80" />
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <button class="btn-icon mobile-toggle" id="menu-toggle" aria-label="Open navigation menu">☰</button>
+      <a href="/" class="logo logo--text" aria-label="PRIME Studio home">
+        <span class="logo__icon" aria-hidden="true">
+          <svg class="logo__cmyk" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="">
+            <rect x="2" y="2" width="16" height="16" fill="#00AEEF" />
+            <rect x="14" y="2" width="16" height="16" fill="#EC008C" />
+            <rect x="2" y="14" width="16" height="16" fill="#FFF200" />
+            <rect x="14" y="14" width="16" height="16" fill="#1A1A1A" />
+          </svg>
+        </span>
+        <span class="logo__text">PRIME<span class="logo-accent">Studio</span></span>
+      </a>
+      <nav class="header-nav-wrap" aria-label="Main navigation">
+        <ul class="header-nav">
+          <li class="nav-item"><a href="/" class="nav-link">Home</a></li>
+          <li class="nav-item has-dropdown">
+            <a href="#" class="nav-link nav-link--dropdown" aria-haspopup="true" aria-expanded="false">Signs &amp; Banners</a>
+            <div class="mega-menu" role="menu">
+              <div class="container mega-menu__inner">
+                <div class="mega-menu__column">
+                  <h4>Printing</h4>
+                  <ul>
+                    <li><a href="/business-cards.html">Business Cards</a></li>
+                    <li><a href="/flyers.html">Flyers</a></li>
+                    <li><a href="/posters.html">Posters</a></li>
+                  </ul>
+                </div>
+                <div class="mega-menu__column">
+                  <h4>Plastic Signs</h4>
+                  <ul>
+                    <li><a href="/services.html">Acrylic Signs</a></li>
+                    <li><a href="/services.html">Foam Board Signs</a></li>
+                    <li><a href="/services.html">Yard Signs</a></li>
+                  </ul>
+                </div>
+                <div class="mega-menu__column">
+                  <h4>Metal Signs</h4>
+                  <ul>
+                    <li><a href="/services.html">Aluminum Signs</a></li>
+                    <li><a href="/services.html">Dibond Signs</a></li>
+                    <li><a href="/services.html">Parking Signs</a></li>
+                  </ul>
+                </div>
+                <div class="mega-menu__column">
+                  <h4>Banners</h4>
+                  <ul>
+                    <li><a href="/services.html">Vinyl Banners</a></li>
+                    <li><a href="/services.html">Mesh Banners</a></li>
+                    <li><a href="/services.html">Feather Flags</a></li>
+                  </ul>
+                </div>
+                <div class="mega-menu__featured">
+                  <h4>Featured</h4>
+                  <a href="/services.html" class="mega-menu__featured-card">
+                    <div class="mega-menu__featured-image">
+                      <img src="assets/hero-signs-fat-taco.jpg" alt="Custom marquee sign" width="200" height="200" loading="lazy" />
+                    </div>
+                    <p class="mega-menu__featured-title">Custom Marquee Signs</p>
+                    <span class="mega-menu__featured-link">Get a quote →</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item"><a href="/services.html" class="nav-link">Services</a></li>
+          <li class="nav-item"><a href="/contact.html" class="nav-link">Contact</a></li>
+          <li class="nav-item"><a href="https://wrap-studio-alpha.vercel.app?_vercel_share=qvfJNllshATVs3GmodUROvQD8q1cGV35" class="nav-link" target="_blank" rel="noopener noreferrer">Wrap Studio</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <span class="header-phone">Need Help? <a href="tel:+13477180866">+1 347-718-0866</a></span>
+        <a href="/services.html#quote-form" class="btn btn-primary btn-thin">Get a Quote</a>
+        <a href="#" class="btn btn-ghost">Sign In</a>
+        <button type="button" class="btn-icon" data-search-open aria-label="Search">🔍</button>
+        <button class="btn-icon cart-btn" aria-label="Cart">🛒<span class="cart-count">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-overlay" id="mobile-overlay"></div>
+  <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <div class="mobile-drawer__header">
+      <a href="/" class="logo logo--text logo--mobile">PRIME<span class="logo-accent">Studio</span></a>
+      <button class="btn-icon" data-close-menu aria-label="Close menu">✕</button>
+    </div>
+    <ul class="mobile-drawer__links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/flyers.html">Flyers</a></li>
+      <li><a href="/business-cards.html">Business Cards</a></li>
+      <li><a href="/cart.html">Cart</a></li>
+    </ul>
+  </nav>
+
+  <main class="product-page">
+    <div class="container">
+      <ol class="breadcrumb">
+        <li><a href="/">Home</a></li>
+        <li><a href="/services.html">Products</a></li>
+        <li aria-current="page">Custom Flyer Printing</li>
+      </ol>
+
+      <div class="product-hero product-hero--flyer">
+        <div class="product-gallery product-gallery--flyer">
+          <div class="product-gallery__main" id="product-gallery-main">
+            <div class="product-gallery__slide" data-gallery-slide="0">
+              <figure class="flyer-gallery-figure flyer-gallery-figure--portrait">
+                <img src="assets/flyer-photo-stack.jpg" alt="Stack of custom printed flyers on a table" width="900" height="1200" loading="eager" />
+              </figure>
+            </div>
+            <div class="product-gallery__slide" data-gallery-slide="1" hidden>
+              <figure class="flyer-gallery-figure flyer-gallery-figure--portrait">
+                <img src="assets/flyer-photo-table.jpg" alt="Folded promotional brochure flyer on a white surface" width="900" height="1200" loading="lazy" />
+              </figure>
+            </div>
+            <div class="product-gallery__slide" data-gallery-slide="2" hidden>
+              <figure class="flyer-gallery-figure flyer-gallery-figure--portrait flyer-gallery-figure--crop-hand">
+                <img src="assets/flyer-photo-hand.jpg" alt="Hand holding a blue printed promotional flyer" width="900" height="1200" loading="lazy" />
+              </figure>
+            </div>
+            <div class="product-gallery__slide" data-gallery-slide="3" hidden>
+              <figure class="flyer-gallery-figure flyer-gallery-figure--portrait">
+                <img src="assets/flyer-photo-meeting.jpg" alt="Person holding up a printed pamphlet flyer outdoors" width="900" height="1200" loading="lazy" />
+              </figure>
+            </div>
+            <div class="product-gallery__slide" data-gallery-slide="4" hidden>
+              <figure class="flyer-gallery-figure flyer-gallery-figure--portrait">
+                <img src="assets/flyer-photo-analytics.jpg" alt="Printed flyer sheet held up in front of artwork" width="900" height="1200" loading="lazy" />
+              </figure>
+            </div>
+          </div>
+          <div class="product-gallery__thumbs">
+            <button type="button" class="product-gallery__thumb is-active" data-gallery-thumb aria-label="Flyer stack">
+              <img src="assets/flyer-photo-stack.jpg" alt="" width="80" height="103" class="flyer-gallery-thumb" />
+            </button>
+            <button type="button" class="product-gallery__thumb" data-gallery-thumb aria-label="Folded brochure">
+              <img src="assets/flyer-photo-table.jpg" alt="" width="80" height="103" class="flyer-gallery-thumb" />
+            </button>
+            <button type="button" class="product-gallery__thumb" data-gallery-thumb aria-label="Hand holding flyer">
+              <img src="assets/flyer-photo-hand.jpg" alt="" width="80" height="103" class="flyer-gallery-thumb flyer-gallery-thumb--crop-hand" />
+            </button>
+            <button type="button" class="product-gallery__thumb" data-gallery-thumb aria-label="Pamphlet in hand">
+              <img src="assets/flyer-photo-meeting.jpg" alt="" width="80" height="103" class="flyer-gallery-thumb" />
+            </button>
+            <button type="button" class="product-gallery__thumb" data-gallery-thumb aria-label="Flyer display">
+              <img src="assets/flyer-photo-analytics.jpg" alt="" width="80" height="103" class="flyer-gallery-thumb" />
+            </button>
+          </div>
+
+          <section class="configurator-section product-checkout-section">
+            <h3 class="configurator-section__title">Your price</h3>
+            <div class="product-checkout-section__price">
+              <span class="product-price-block__total" id="product-price-total">$49.50</span>
+              <span class="product-price-block__each"><span id="product-price-each">$0.99</span> / flyer</span>
+            </div>
+            <p class="product-price-block__summary" id="product-config-summary">50 flyers · 8.5 × 11 Inch · Single-Sided</p>
+            <button type="button" class="btn btn-primary btn-full btn-lg product-checkout-section__cart" data-add-cart>Add to Cart</button>
+            <div class="product-actions product-actions--checkout">
+              <button type="button" class="btn btn-outline" data-upload-design>Upload Design</button>
+              <button type="button" class="btn btn-outline" data-design-online>Design Online</button>
+            </div>
+            <p class="product-actions-note">Artwork not ready? <a href="#">Buy Now and Design Later</a></p>
+          </section>
+        </div>
+
+        <div class="product-buy-box">
+          <div class="product-buy-box__title-row">
+            <h1 class="product-buy-box__title">Custom Flyer Printing</h1>
+            <span class="badge badge-new">New</span>
+          </div>
+          <p class="product-excerpt" id="product-excerpt">
+            Print flyers to showcase promotions, advertise, or raise awareness. Made of thick, durable material to avoid wrinkling and tearing.
+            <span class="product-excerpt__more"> Flat, single-sheet promotional tools that are easy to hand out, mail, or display on a counter — ideal for product launches, events, and seasonal sales.</span>
+            <button type="button" class="product-excerpt__toggle" id="read-more-btn">Read More</button>
+          </p>
+
+          <div class="product-highlights">
+            <p><strong>Key Features of Custom Flyers:</strong></p>
+            <ul>
+              <li>Premium quality paper that makes your design pop</li>
+              <li>Small and large size options to fit your business needs</li>
+              <li>Single- and double-sided printing for different campaigns</li>
+              <li>Availability of 50 to 5,000 sheets per order</li>
+            </ul>
+          </div>
+
+          <div class="product-configurator product-configurator--cards">
+            <section class="configurator-section">
+              <h3 class="configurator-section__title">Size</h3>
+              <div class="radio-pill-group radio-pill-group--size radio-pill-group--size-flyer" data-config-group="size">
+                <button type="button" class="radio-pill selected" data-modifier="0">8.5 × 11″ <span class="radio-pill__hint">Large</span></button>
+                <button type="button" class="radio-pill" data-modifier="0">5.5 × 8.5″ <span class="radio-pill__hint">Small</span></button>
+              </div>
+            </section>
+
+            <div class="configurator-grid">
+              <section class="configurator-section">
+                <h3 class="configurator-section__title">Orientation</h3>
+                <div class="radio-pill-group" data-config-group="orientation">
+                  <button type="button" class="radio-pill selected" data-modifier="0">Horizontal</button>
+                  <button type="button" class="radio-pill" data-modifier="0">Vertical</button>
+                </div>
+              </section>
+
+              <section class="configurator-section">
+                <h3 class="configurator-section__title">Paper Stock</h3>
+                <div class="radio-pill-group" data-config-group="paper">
+                  <button type="button" class="radio-pill selected" data-modifier="0">100lb Gloss Cover</button>
+                </div>
+              </section>
+
+              <section class="configurator-section configurator-section--wide">
+                <h3 class="configurator-section__title">Printing Sides</h3>
+                <div class="radio-pill-group" data-config-group="sides">
+                  <button type="button" class="radio-pill selected" data-modifier="0">Single-Sided</button>
+                  <button type="button" class="radio-pill" data-modifier="0.79">Double-Sided <span class="price-modifier">+$0.79</span></button>
+                </div>
+              </section>
+
+              <section class="configurator-section configurator-section--wide">
+                <h3 class="configurator-section__title">Quantity</h3>
+                <div class="configurator-qty-row">
+                  <div class="quantity-stepper quantity-stepper--lg">
+                    <button type="button" data-qty-minus aria-label="Decrease quantity">−</button>
+                    <input type="number" id="product-qty" value="50" min="50" max="5000" step="50" aria-label="Quantity" />
+                    <button type="button" data-qty-plus aria-label="Increase quantity">+</button>
+                  </div>
+                  <p class="config-hint config-hint--inline">Buy more, save more · 50–5,000 flyers</p>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-section-tabs" role="tablist">
+        <button type="button" class="config-tab active" data-product-tab="overview" role="tab" aria-selected="true">Overview</button>
+        <button type="button" class="config-tab" data-product-tab="use-cases" role="tab" aria-selected="false">Use Cases</button>
+        <button type="button" class="config-tab" data-product-tab="faq" role="tab" aria-selected="false">FAQ</button>
+        <button type="button" class="config-tab" data-product-tab="templates" role="tab" aria-selected="false">Templates</button>
+      </div>
+
+      <div class="product-panel" data-product-panel="overview">
+        <section class="product-content-section">
+          <h2>What are Flyers?</h2>
+          <p>Flat flyers are single-sheet promotional tools consisting of high-quality paper. Since custom flyers are flat, they are very easy to hand out, put in a mailbox, or display on a counter.</p>
+          <p>Stay in control of your message, budget, and reach with our custom flyers. They display your offer, provide coupons, and build brand awareness by carrying your name, logo, and colors. Order anywhere from 50 to 5,000 flyers online at once.</p>
+
+          <h2>Materials and Printing Technology</h2>
+          <p>We print every flyer on 100 lb Gloss Cover paper stock — thick and durable so your flyers won't wrinkle or tear as you pass them around. A glossy finish commands attention in every industry.</p>
+          <p>Our custom flyer printing delivers high-resolution results: sharp photos, clear text, and consistent brand colors. Choose single- or double-sided printing for extra room when you have more to say.</p>
+
+          <h2>Custom Flyer Sizes</h2>
+          <p>The smaller 5.5″ × 8.5″ size is great for handing out on the street. The larger 8.5″ × 11″ size is ideal for menus or poster-style displays.</p>
+
+          <h2>Specifications</h2>
+          <table class="spec-table">
+            <tbody>
+              <tr><th>Paper Stock</th><td>100lb Gloss Cover (thick and sturdy)</td></tr>
+              <tr><th>Sizes</th><td>Small (5.5″ × 8.5″) or Large (8.5″ × 11″)</td></tr>
+              <tr><th>Printing Sides</th><td>Front only or both sides</td></tr>
+              <tr><th>Quantity</th><td>50 to 5,000 flyers per order</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="product-content-section">
+          <h2>Related Products</h2>
+          <div class="related-products">
+            <a href="/posters.html" class="product-card">
+              <div class="product-card__image">
+                <img src="assets/related-poster.jpg" alt="Colorful printed posters displayed on a wall" width="832" height="832" loading="lazy" />
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title">Paper Poster Printing</h3>
+                <p class="product-card__desc">Time-tested poster prints for decorative and promotional signs.</p>
+                <p class="product-card__desc"><strong>From $13.17</strong></p>
+              </div>
+            </a>
+            <a href="/services.html" class="product-card">
+              <div class="product-card__image">
+                <img src="assets/related-postcard.jpg" alt="Printed greeting postcards on a wooden table" width="832" height="832" loading="lazy" />
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title">Postcard Printing</h3>
+                <p class="product-card__desc">Vibrant designs for effective direct mail campaigns.</p>
+                <p class="product-card__desc"><strong>From $38.00</strong></p>
+              </div>
+            </a>
+            <a href="/services.html" class="product-card">
+              <div class="product-card__image">
+                <img src="assets/related-brochure.jpg" alt="Folded promotional brochure with printed design" width="832" height="832" loading="lazy" />
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title">Brochure Printing</h3>
+                <p class="product-card__desc">Bold marketing materials for networking and events.</p>
+                <p class="product-card__desc"><strong>From $181.00</strong></p>
+              </div>
+            </a>
+          </div>
+        </section>
+      </div>
+
+      <div class="product-panel" data-product-panel="use-cases" hidden>
+        <section class="product-content-section">
+          <h2>Common Uses of Customized Flyers</h2>
+          <div class="application-grid">
+            <article class="application-card">
+              <h3>Business Flyers</h3>
+              <p>Show off a new product line, spread the word about a discount, or print your logo and contact details to keep your brand memorable.</p>
+            </article>
+            <article class="application-card">
+              <h3>Event Flyers</h3>
+              <p>Get the word out about an opening, show, or local meetup. Rally a crowd for a charity drive, class, or holiday event.</p>
+            </article>
+            <article class="application-card">
+              <h3>Political Campaigns</h3>
+              <p>Put a face to the name with a sharp candidate photo. Remind voters when to vote and where their polling place is.</p>
+            </article>
+            <article class="application-card">
+              <h3>Direct Mail Campaigns</h3>
+              <p>Reach mailboxes directly with a tucked-in promo code. Tease an upcoming sale or the launch of a new product.</p>
+            </article>
+            <article class="application-card">
+              <h3>Retail Stores</h3>
+              <p>Announce sales, new arrivals, or flash offers. Slip one into every shopping bag with store name, address, and contact details.</p>
+            </article>
+            <article class="application-card">
+              <h3>Restaurants &amp; Hospitality</h3>
+              <p>Use flyers as menus, coupons, or event invites. Promote specials and weekend deals with glossy, spill-resistant stock.</p>
+            </article>
+          </div>
+
+          <h2>How to Make and Print Flyers Online</h2>
+          <div class="design-steps">
+            <div class="design-step"><div class="design-step__num">1</div><p>Use our online tool to customize your design</p></div>
+            <div class="design-step"><div class="design-step__num">2</div><p>Personalize colors, background, and text</p></div>
+            <div class="design-step"><div class="design-step__num">3</div><p>Pick a ready-made template or upload artwork</p></div>
+            <div class="design-step"><div class="design-step__num">4</div><p>Verify configuration and proceed to checkout</p></div>
+            <div class="design-step"><div class="design-step__num">5</div><p>Get your order delivered with fast turnaround</p></div>
+          </div>
+        </section>
+      </div>
+
+      <div class="product-panel" data-product-panel="faq" hidden>
+        <section class="product-content-section">
+          <h2>FAQs</h2>
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger">Where can I get flyers printed?<span aria-hidden="true">▼</span></button>
+            <div class="accordion-content"><p>Upload your own design, customize elements, and have it delivered to your door — or use our ready-made templates to save time.</p></div>
+          </div>
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger">What paper type do you use?<span aria-hidden="true">▼</span></button>
+            <div class="accordion-content"><p>We produce business flyers on 100 lb Gloss Cover paper stock.</p></div>
+          </div>
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger">Can I print double-sided flyers?<span aria-hidden="true">▼</span></button>
+            <div class="accordion-content"><p>Yes. Choose front-only or both-side printing to suit your campaign needs.</p></div>
+          </div>
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger">When can I get my order shipped?<span aria-hidden="true">▼</span></button>
+            <div class="accordion-content"><p>Production takes three to five business days. Free ground shipping on orders over $99 across the contiguous US.</p></div>
+          </div>
+        </section>
+      </div>
+
+      <div class="product-panel" data-product-panel="templates" hidden>
+        <section class="product-content-section">
+          <div class="section-header">
+            <h2 class="section-title">Custom Flyer Templates</h2>
+            <a href="#" class="btn btn-ghost">View All →</a>
+          </div>
+          <div class="template-grid">
+            <a href="#" class="template-card">
+              <div class="template-card__preview template-card__preview--flyer">
+                <img src="assets/flyer-photo-stack.jpg" alt="Blood donation awareness flyer template" width="900" height="1200" loading="lazy" />
+              </div>
+              <p class="template-card__title">Blood Donation Awareness</p>
+            </a>
+            <a href="#" class="template-card">
+              <div class="template-card__preview template-card__preview--flyer">
+                <img src="assets/flyer-photo-table.jpg" alt="Property listing flyer template" width="900" height="1200" loading="lazy" />
+              </div>
+              <p class="template-card__title">Property Listing Flyer</p>
+            </a>
+            <a href="#" class="template-card">
+              <div class="template-card__preview template-card__preview--flyer">
+                <img src="assets/flyer-photo-meeting.jpg" alt="Classical music festival flyer template" width="900" height="1200" loading="lazy" />
+              </div>
+              <p class="template-card__title">Classical Music Festival</p>
+            </a>
+            <a href="#" class="template-card">
+              <div class="template-card__preview template-card__preview--flyer">
+                <img src="assets/flyer-photo-hand.jpg" alt="Restaurant weekend specials flyer template" width="900" height="1200" loading="lazy" />
+              </div>
+              <p class="template-card__title">Restaurant Weekend Specials</p>
+            </a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="/" class="logo logo--text logo--footer" aria-label="PRIME Studio home">
+          <span class="logo__icon" aria-hidden="true">
+            <svg class="logo__cmyk" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="">
+              <rect x="2" y="2" width="16" height="16" fill="#00AEEF" />
+              <rect x="14" y="2" width="16" height="16" fill="#EC008C" />
+              <rect x="2" y="14" width="16" height="16" fill="#FFF200" />
+              <rect x="14" y="14" width="16" height="16" fill="#1A1A1A" />
+            </svg>
+          </span>
+          <span class="logo__text">PRIME<span class="logo-accent">Studio</span></span>
+        </a>
+        <p>Custom sign making &amp; printing for businesses.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/services.html">Services</a></li>
+          <li><a href="#">Templates</a></li>
+          <li><a href="/contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+13477180866">+1 347-718-0866</a></li>
+          <li><a href="mailto:support@signprint.com">support@signprint.com</a></li>
+        </ul>
+        <a href="/admin.html" class="footer-admin-btn">Admin</a>
+      </div>
+    </div>
+    <div class="container footer-copy">
+      <p>© 2026 PRIME Studio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="/flyers.js"></script>
+</body>
+</html>

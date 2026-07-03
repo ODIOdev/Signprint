@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Print Dashboard | PRIME Studio Admin</title>
+  <link rel="stylesheet" href="design-system/tokens.css?v=8" />
+  <link rel="stylesheet" href="design-system/components.css?v=110" />
+</head>
+<body class="admin-page">
+  <header class="admin-header">
+    <div class="admin-header__inner">
+      <a href="/" class="logo logo--text admin-header__logo" aria-label="PRIME Studio home">
+        <span class="logo__icon" aria-hidden="true">
+          <svg class="logo__cmyk" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="">
+            <rect x="2" y="2" width="16" height="16" fill="#00AEEF" />
+            <rect x="14" y="2" width="16" height="16" fill="#EC008C" />
+            <rect x="2" y="14" width="16" height="16" fill="#FFF200" />
+            <rect x="14" y="14" width="16" height="16" fill="#1A1A1A" />
+          </svg>
+        </span>
+        <span class="logo__text">PRIME<span class="logo-accent">Studio</span></span>
+      </a>
+      <span class="admin-header__badge">Print Dashboard</span>
+      <a href="/" class="admin-header__back">← Back to site</a>
+    </div>
+  </header>
+
+  <div class="admin-layout">
+    <aside class="admin-sidebar" aria-label="Admin navigation">
+      <div class="admin-sidebar__brand">
+        <a href="/" class="admin-sidebar__logo-link" aria-label="PRIME Studio home">
+          <img
+            class="admin-sidebar__logo"
+            src="/assets/prime-studio-logo.png?v=2"
+            alt="PRIME Studio Signs & Wrapping"
+            width="220"
+            height="280"
+            loading="eager"
+          />
+        </a>
+      </div>
+
+      <nav class="admin-nav">
+        <p class="admin-nav__section">Workspace</p>
+        <button type="button" class="admin-nav__link is-active" data-admin-panel="overview">
+          <span class="admin-nav__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+          </span>
+          <span class="admin-nav__text">Overview</span>
+        </button>
+        <button type="button" class="admin-nav__link" data-admin-panel="orders">
+          <span class="admin-nav__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 12h6"/><path d="M9 16h6"/></svg>
+          </span>
+          <span class="admin-nav__text">Orders</span>
+        </button>
+        <button type="button" class="admin-nav__link" data-admin-panel="clients">
+          <span class="admin-nav__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </span>
+          <span class="admin-nav__text">Clients</span>
+        </button>
+
+        <p class="admin-nav__section">Fulfillment</p>
+        <button type="button" class="admin-nav__link" data-admin-panel="shipping">
+          <span class="admin-nav__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v13H16"/><path d="M8 3H3v13h5"/><path d="M12 22V7"/><path d="M8 7h8"/><path d="M5 10h2"/><path d="M17 10h2"/></svg>
+          </span>
+          <span class="admin-nav__text">Shipping</span>
+        </button>
+        <button type="button" class="admin-nav__link admin-nav__link--messages" data-admin-panel="messages">
+          <span class="admin-nav__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </span>
+          <span class="admin-nav__text">Messages</span>
+          <span class="admin-nav__badge" id="admin-messages-badge" hidden></span>
+        </button>
+      </nav>
+
+      <div class="admin-sidebar__footer">
+        <a href="/" class="admin-sidebar__back">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>
+          Back to site
+        </a>
+      </div>
+    </aside>
+
+    <main class="admin-main" id="admin-main">
+      <section class="admin-panel admin-panel--overview is-active" id="admin-overview" data-panel="overview">
+        <header class="dash-header">
+          <div class="dash-header__copy">
+            <h1 class="admin-panel__title dash-header__title">Dashboard</h1>
+          </div>
+          <div class="dash-header__status">
+            <span class="dash-live"><span class="dash-live__dot" aria-hidden="true"></span>Live data</span>
+          </div>
+        </header>
+
+        <div class="dash-kpis" id="admin-stats"></div>
+
+        <div class="dash-grid">
+          <article class="dash-card dash-card--chart" id="dash-orders-chart" aria-label="Orders by status"></article>
+          <article class="dash-card dash-card--chart" id="dash-shipping-chart" aria-label="Shipments by status"></article>
+          <article class="dash-card dash-card--pipeline" id="dash-pipeline" aria-label="Production pipeline"></article>
+          <article class="dash-card dash-card--tracking" id="dash-tracking" aria-label="Shipment tracking"></article>
+          <article class="dash-card dash-card--feed">
+            <header class="dash-card__head">
+              <div>
+                <h2 class="dash-card__title">Recent orders</h2>
+                <p class="dash-card__sub">Latest print jobs in the queue</p>
+              </div>
+              <button type="button" class="dash-card__link" data-admin-panel="orders">View all</button>
+            </header>
+            <div class="dash-feed" id="admin-recent-orders"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="admin-panel admin-panel--orders" id="admin-orders" data-panel="orders" hidden>
+        <header class="orders-head admin-panel__header admin-panel__header--row">
+          <div>
+            <h1 class="admin-panel__title">Orders</h1>
+            <p class="admin-panel__lead">Manage print jobs from quote to completion.</p>
+          </div>
+          <button type="button" class="btn btn-primary orders-head__cta" id="admin-add-order-btn">New order</button>
+        </header>
+
+        <div class="orders-board">
+          <div class="orders-board__stats" id="orders-stats" aria-label="Order counts by status"></div>
+
+          <div class="orders-board__toolbar">
+            <div class="orders-board__filters" id="orders-filters" role="tablist" aria-label="Filter orders by status"></div>
+            <label class="orders-board__search">
+              <span class="visually-hidden">Search orders</span>
+              <input type="search" id="orders-search" placeholder="Search product, client, or ID…" autocomplete="off" />
+            </label>
+          </div>
+
+          <form class="orders-form" id="admin-order-form" hidden>
+            <div class="orders-form__head">
+              <h2 class="orders-form__title">New order</h2>
+              <p class="orders-form__sub">Add a print job to the production queue</p>
+            </div>
+            <div class="admin-form-grid orders-form__grid">
+              <div class="form-field">
+                <label for="order-client">Client</label>
+                <select id="order-client" name="clientId" required></select>
+              </div>
+              <div class="form-field">
+                <label for="order-product">Product</label>
+                <input type="text" id="order-product" name="product" required placeholder="e.g. Business Cards" />
+              </div>
+              <div class="form-field">
+                <label for="order-qty">Quantity</label>
+                <input type="number" id="order-qty" name="quantity" min="1" value="1" required />
+              </div>
+              <div class="form-field">
+                <label for="order-total">Total ($)</label>
+                <input type="number" id="order-total" name="total" min="0" step="0.01" required />
+              </div>
+              <div class="form-field">
+                <label for="order-due">Due date</label>
+                <input type="date" id="order-due" name="dueDate" />
+              </div>
+              <div class="form-field">
+                <label for="order-status">Status</label>
+                <select id="order-status" name="status"></select>
+              </div>
+              <div class="form-field admin-form-grid__full">
+                <label for="order-notes">Notes</label>
+                <textarea id="order-notes" name="notes" rows="2" placeholder="Specs, finishes, install details…"></textarea>
+              </div>
+            </div>
+            <div class="orders-form__actions">
+              <button type="submit" class="btn btn-primary">Save order</button>
+              <button type="button" class="btn btn-ghost" data-cancel-form="admin-order-form">Cancel</button>
+            </div>
+          </form>
+
+          <div class="orders-board__list" id="admin-orders-table"></div>
+        </div>
+      </section>
+
+      <section class="admin-panel admin-panel--clients" id="admin-clients" data-panel="clients" hidden>
+        <header class="clients-head admin-panel__header admin-panel__header--row">
+          <div>
+            <h1 class="admin-panel__title">Clients</h1>
+            <p class="admin-panel__lead">Customer accounts and contact details.</p>
+          </div>
+          <button type="button" class="btn btn-primary clients-head__cta" id="admin-add-client-btn">New client</button>
+        </header>
+
+        <div class="clients-board">
+          <div class="clients-board__stats" id="clients-stats" aria-label="Client summary"></div>
+
+          <div class="clients-board__toolbar">
+            <label class="clients-board__search">
+              <span class="visually-hidden">Search clients</span>
+              <input type="search" id="clients-search" placeholder="Search company, contact, email, or phone…" autocomplete="off" />
+            </label>
+          </div>
+
+          <form class="clients-form" id="admin-client-form" hidden>
+            <div class="clients-form__head">
+              <h2 class="clients-form__title">New client</h2>
+              <p class="clients-form__sub">Add a customer account for orders and messaging</p>
+            </div>
+            <div class="admin-form-grid clients-form__grid">
+              <div class="form-field">
+                <label for="client-name">Contact name</label>
+                <input type="text" id="client-name" name="name" required placeholder="e.g. Maria Lopez" />
+              </div>
+              <div class="form-field">
+                <label for="client-company">Company</label>
+                <input type="text" id="client-company" name="company" required placeholder="e.g. Fat Taco" />
+              </div>
+              <div class="form-field">
+                <label for="client-email">Email</label>
+                <input type="email" id="client-email" name="email" required placeholder="name@company.com" />
+              </div>
+              <div class="form-field">
+                <label for="client-phone">Phone</label>
+                <input type="tel" id="client-phone" name="phone" placeholder="(555) 555-0100" />
+              </div>
+            </div>
+            <div class="clients-form__actions">
+              <button type="submit" class="btn btn-primary">Save client</button>
+              <button type="button" class="btn btn-ghost" data-cancel-form="admin-client-form">Cancel</button>
+            </div>
+          </form>
+
+          <div class="clients-board__list" id="admin-clients-table"></div>
+        </div>
+      </section>
+
+      <section class="admin-panel admin-panel--shipping" id="admin-shipping" data-panel="shipping" hidden>
+        <header class="admin-panel__header">
+          <h1 class="admin-panel__title">Shipping</h1>
+          <p class="admin-panel__lead">Rate shop across carriers and create labels — UPS, FedEx, USPS, and DHL.</p>
+        </header>
+
+        <div class="ship-workspace">
+          <div class="ship-config admin-card">
+            <h2 class="ship-config__title">Shipment details</h2>
+
+            <div class="form-field">
+              <label for="ship-order-select">Order</label>
+              <select id="ship-order-select" name="orderId">
+                <option value="" disabled selected>Select order to ship</option>
+              </select>
+            </div>
+
+            <div class="ship-address-grid">
+              <div class="ship-address">
+                <h3 class="ship-address__heading">Ship from</h3>
+                <p class="ship-address__text">
+                  <strong>PRIME Studio</strong><br />
+                  84-02 Roosevelt Ave<br />
+                  Jackson Heights, NY 11372
+                </p>
+              </div>
+              <div class="ship-address">
+                <h3 class="ship-address__heading">Ship to</h3>
+                <div class="ship-address__fields">
+                  <input type="text" id="ship-to-name" placeholder="Company / name" aria-label="Ship to name" />
+                  <input type="text" id="ship-to-line1" placeholder="Street address" aria-label="Ship to street" />
+                  <div class="ship-address__row">
+                    <input type="text" id="ship-to-city" placeholder="City" aria-label="Ship to city" />
+                    <input type="text" id="ship-to-state" placeholder="ST" maxlength="2" aria-label="Ship to state" />
+                    <input type="text" id="ship-to-zip" placeholder="ZIP" maxlength="10" aria-label="Ship to ZIP" required />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="ship-package">
+              <h3 class="ship-package__heading">Package</h3>
+              <div class="ship-package__grid">
+                <div class="form-field">
+                  <label for="ship-weight">Weight (lbs)</label>
+                  <input type="number" id="ship-weight" min="0.1" step="0.1" value="5" />
+                </div>
+                <div class="form-field">
+                  <label for="ship-length">Length (in)</label>
+                  <input type="number" id="ship-length" min="1" value="12" />
+                </div>
+                <div class="form-field">
+                  <label for="ship-width">Width (in)</label>
+                  <input type="number" id="ship-width" min="1" value="10" />
+                </div>
+                <div class="form-field">
+                  <label for="ship-height">Height (in)</label>
+                  <input type="number" id="ship-height" min="1" value="4" />
+                </div>
+              </div>
+            </div>
+
+            <div id="ship-simulator" class="ship-simulator-wrap" aria-label="Shipment presets and estimates"></div>
+
+            <button type="button" class="btn btn-primary btn-full" id="ship-get-rates-btn">Get rates</button>
+          </div>
+
+          <div class="ship-rates-panel admin-card">
+            <header class="ship-rates-panel__header">
+              <div>
+                <h2 class="ship-rates-panel__title">Compare rates</h2>
+                <p class="ship-rates-panel__summary" id="ship-rates-summary"></p>
+              </div>
+              <div class="ship-rates-panel__tools">
+                <label class="ship-rates-panel__sort">
+                  <span class="visually-hidden">Sort rates by</span>
+                  <select id="ship-rate-sort">
+                    <option value="price">Best price</option>
+                    <option value="speed">Fastest</option>
+                  </select>
+                </label>
+                <button type="button" class="btn btn-primary" id="ship-create-label-btn" disabled>Create label</button>
+              </div>
+            </header>
+            <div class="ship-carrier-strip" aria-label="Supported carriers">
+              <span class="ship-carrier-strip__item ship-carrier-strip__item--ups">
+                <img class="ship-carrier-strip__logo" src="/assets/carriers/ups.svg" alt="UPS" width="32" height="32" loading="lazy" />
+              </span>
+              <span class="ship-carrier-strip__item ship-carrier-strip__item--fedex">
+                <img class="ship-carrier-strip__logo" src="/assets/carriers/fedex.svg" alt="FedEx" width="72" height="26" loading="lazy" />
+              </span>
+              <span class="ship-carrier-strip__item ship-carrier-strip__item--usps">
+                <img class="ship-carrier-strip__logo" src="/assets/carriers/usps.svg" alt="USPS" width="88" height="16" loading="lazy" />
+              </span>
+              <span class="ship-carrier-strip__item ship-carrier-strip__item--dhl">
+                <img class="ship-carrier-strip__logo" src="/assets/carriers/dhl.svg" alt="DHL" width="64" height="14" loading="lazy" />
+              </span>
+            </div>
+            <div class="ship-sim-toolbar" id="ship-sim-toolbar" hidden></div>
+            <div class="ship-rates-list is-simulator-mode" id="ship-rates-list" role="listbox" aria-label="Shipping rates"></div>
+          </div>
+        </div>
+
+        <div class="ship-label-preview" id="ship-label-preview" hidden></div>
+        <div class="ship-label-modal" id="ship-label-modal" hidden aria-hidden="true">
+          <div class="ship-label-modal__backdrop" data-close-label-modal></div>
+          <div class="ship-label-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="ship-label-modal-title">
+            <div id="ship-label-modal-content"></div>
+          </div>
+        </div>
+
+        <section class="ship-history admin-card" aria-labelledby="ship-history-heading">
+          <h2 class="admin-card__title" id="ship-history-heading">Recent labels</h2>
+          <div class="admin-table-wrap" id="admin-shipping-table"></div>
+        </section>
+      </section>
+
+      <section class="admin-panel" id="admin-messages" data-panel="messages" hidden>
+        <header class="admin-panel__header">
+          <h1 class="admin-panel__title">Messages</h1>
+          <p class="admin-panel__lead">Connect communication channels and manage all customer conversations in one place.</p>
+        </header>
+
+        <section class="msg-channels" aria-labelledby="msg-channels-heading">
+          <header class="msg-channels__header">
+            <h2 id="msg-channels-heading" class="msg-channels__title">Channel integrations</h2>
+            <p class="msg-channels__lead">Configure API connections for WhatsApp, email, SMS, and internal team chat.</p>
+          </header>
+          <div class="msg-channels__grid" id="admin-channels-grid" aria-label="Communication channel integrations"></div>
+        </section>
+
+        <section class="msg-inbox" aria-labelledby="msg-inbox-heading">
+          <h2 id="msg-inbox-heading" class="msg-inbox__title">Inbox</h2>
+          <div class="admin-messages">
+            <div class="admin-messages__list-wrap admin-card">
+              <ul class="admin-messages__list" id="admin-messages-list" aria-label="Message inbox"></ul>
+            </div>
+            <div class="admin-messages__detail admin-card" id="admin-message-detail">
+              <p class="admin-empty">Select a message to read.</p>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Print Dashboard | PRIME Studio Admin</title>
+  <script type="module" crossorigin src="/assets/admin-3WD9LVQo.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/functions-Clh0mhFV.js">
+  <link rel="stylesheet" crossorigin href="/assets/functions-BHo6SCaV.css">
+  <link rel="stylesheet" crossorigin href="/assets/admin-DhxRlPKs.css">
+</head>
+<body class="admin-page">
+  <header class="admin-header">
+    <div class="admin-header__inner">
+      <a href="/" class="logo logo--text admin-header__logo" aria-label="PRIME Studio home">
+        <span class="logo__icon" aria-hidden="true">
+          <svg class="logo__cmyk" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="">
+            <rect x="2" y="2" width="16" height="16" fill="#00AEEF" />
+            <rect x="14" y="2" width="16" height="16" fill="#EC008C" />
+            <rect x="2" y="14" width="16" height="16" fill="#FFF200" />
+            <rect x="14" y="14" width="16" height="16" fill="#1A1A1A" />
+          </svg>
+        </span>
+        <span class="logo__text">PRIME<span class="logo-accent">Studio</span></span>
+      </a>
+      <span class="admin-header__badge">Print Dashboard</span>
+      <a href="/" class="admin-header__back">← Back to site</a>
+    </div>
+  </header>
+
+  <div class="admin-layout">
+    <aside class="admin-sidebar" aria-label="Admin navigation">
+      <div class="admin-sidebar__brand">
+        <a href="/" class="admin-sidebar__logo-link" aria-label="PRIME Studio home">
+          <img
+            class="admin-sidebar__logo"
+            src="/assets/prime-studio-logo-D597Re1A.png?v=2"
+            alt="PRIME Studio Signs & Wrapping"
+            width="220"
+            height="280"
+            loading="eager"
+          />
+        </a>
+      </div>
+
+      <nav class="admin-nav">
+        <p class="admin-nav__section">Workspace</p>
+        <button type="button" class="admin-nav__link is-active" data-admin-panel="overview">
+          <span class="admin-nav__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+          </span>
+          <span class="admin-nav__text">Overview</span>
+        </button>
+        <button type="button" class="admin-nav__link" data-admin-panel="orders">
+          <span class="admin-nav__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 12h6"/><path d="M9 16h6"/></svg>
+          </span>
+          <span class="admin-nav__text">Orders</span>
+        </button>
+        <button type="button" class="admin-nav__link" data-admin-panel="clients">
+          <span class="admin-nav__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </span>
+          <span class="admin-nav__text">Clients</span>
+        </button>
+
+        <p class="admin-nav__section">Fulfillment</p>
+        <button type="button" class="admin-nav__link" data-admin-panel="shipping">
+          <span class="admin-nav__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v13H16"/><path d="M8 3H3v13h5"/><path d="M12 22V7"/><path d="M8 7h8"/><path d="M5 10h2"/><path d="M17 10h2"/></svg>
+          </span>
+          <span class="admin-nav__text">Shipping</span>
+        </button>
+        <button type="button" class="admin-nav__link admin-nav__link--messages" data-admin-panel="messages">
+          <span class="admin-nav__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </span>
+          <span class="admin-nav__text">Messages</span>
+          <span class="admin-nav__badge" id="admin-messages-badge" hidden></span>
+        </button>
+      </nav>
+
+      <div class="admin-sidebar__footer">
+        <a href="/" class="admin-sidebar__back">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>
+          Back to site
+        </a>
+      </div>
+    </aside>
+
+    <main class="admin-main" id="admin-main">
+      <section class="admin-panel admin-panel--overview is-active" id="admin-overview" data-panel="overview">
+        <header class="dash-header">
+          <div class="dash-header__copy">
+            <h1 class="admin-panel__title dash-header__title">Dashboard</h1>
+          </div>
+          <div class="dash-header__status">
+            <span class="dash-live"><span class="dash-live__dot" aria-hidden="true"></span>Live data</span>
+          </div>
+        </header>
+
+        <div class="dash-kpis" id="admin-stats"></div>
+
+        <div class="dash-grid">
+          <article class="dash-card dash-card--chart" id="dash-orders-chart" aria-label="Orders by status"></article>
+          <article class="dash-card dash-card--chart" id="dash-shipping-chart" aria-label="Shipments by status"></article>
+          <article class="dash-card dash-card--pipeline" id="dash-pipeline" aria-label="Production pipeline"></article>
+          <article class="dash-card dash-card--tracking" id="dash-tracking" aria-label="Shipment tracking"></article>
+          <article class="dash-card dash-card--feed dash-card--feed-wide">
+            <header class="dash-card__head">
+              <div>
+                <h2 class="dash-card__title">Recent orders</h2>
+                <p class="dash-card__sub">Latest print jobs in the queue</p>
+              </div>
+              <button type="button" class="dash-card__link" data-admin-panel="orders">View all</button>
+            </header>
+            <div class="dash-feed" id="admin-recent-orders"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="admin-panel admin-panel--orders" id="admin-orders" data-panel="orders" hidden>
+        <header class="orders-head admin-panel__header admin-panel__header--row">
+          <div>
+            <h1 class="admin-panel__title">Orders</h1>
+            <p class="admin-panel__lead">Manage print jobs from quote to completion.</p>
+          </div>
+          <button type="button" class="btn btn-primary orders-head__cta" id="admin-add-order-btn">New order</button>
+        </header>
+
+        <div class="orders-board">
+          <div class="orders-board__stats" id="orders-stats" aria-label="Order counts by status"></div>
+
+          <div class="orders-board__toolbar">
+            <div class="orders-board__filters" id="orders-filters" role="tablist" aria-label="Filter orders by status"></div>
+            <label class="orders-board__search">
+              <span class="visually-hidden">Search orders</span>
+              <input type="search" id="orders-search" placeholder="Search product, client, or ID…" autocomplete="off" />
+            </label>
+          </div>
+
+          <form class="orders-form" id="admin-order-form" hidden>
+            <div class="orders-form__head">
+              <h2 class="orders-form__title">New order</h2>
+              <p class="orders-form__sub">Add a print job to the production queue</p>
+            </div>
+            <div class="admin-form-grid orders-form__grid">
+              <div class="form-field">
+                <label for="order-client">Client</label>
+                <select id="order-client" name="clientId" required></select>
+              </div>
+              <div class="form-field">
+                <label for="order-product">Product</label>
+                <input type="text" id="order-product" name="product" required placeholder="e.g. Business Cards" />
+              </div>
+              <div class="form-field">
+                <label for="order-qty">Quantity</label>
+                <input type="number" id="order-qty" name="quantity" min="1" value="1" required />
+              </div>
+              <div class="form-field">
+                <label for="order-total">Total ($)</label>
+                <input type="number" id="order-total" name="total" min="0" step="0.01" required />
+              </div>
+              <div class="form-field">
+                <label for="order-due">Due date</label>
+                <input type="date" id="order-due" name="dueDate" />
+              </div>
+              <div class="form-field">
+                <label for="order-status">Status</label>
+                <select id="order-status" name="status"></select>
+              </div>
+              <div class="form-field admin-form-grid__full">
+                <label for="order-notes">Notes</label>
+                <textarea id="order-notes" name="notes" rows="2" placeholder="Specs, finishes, install details…"></textarea>
+              </div>
+            </div>
+            <div class="orders-form__actions">
+              <button type="submit" class="btn btn-primary">Save order</button>
+              <button type="button" class="btn btn-ghost" data-cancel-form="admin-order-form">Cancel</button>
+            </div>
+          </form>
+
+          <div class="orders-board__list" id="admin-orders-table"></div>
+        </div>
+      </section>
+
+      <section class="admin-panel admin-panel--clients" id="admin-clients" data-panel="clients" hidden>
+        <header class="clients-head admin-panel__header admin-panel__header--row">
+          <div>
+            <h1 class="admin-panel__title">Clients</h1>
+            <p class="admin-panel__lead">Customer accounts and contact details.</p>
+          </div>
+          <button type="button" class="btn btn-primary clients-head__cta" id="admin-add-client-btn">New client</button>
+        </header>
+
+        <div class="clients-board">
+          <div class="clients-board__stats" id="clients-stats" aria-label="Client summary"></div>
+
+          <div class="clients-board__toolbar">
+            <label class="clients-board__search">
+              <span class="visually-hidden">Search clients</span>
+              <input type="search" id="clients-search" placeholder="Search company, contact, email, or phone…" autocomplete="off" />
+            </label>
+          </div>
+
+          <form class="clients-form" id="admin-client-form" hidden>
+            <div class="clients-form__head">
+              <h2 class="clients-form__title">New client</h2>
+              <p class="clients-form__sub">Add a customer account for orders and messaging</p>
+            </div>
+            <div class="admin-form-grid clients-form__grid">
+              <div class="form-field">
+                <label for="client-name">Contact name</label>
+                <input type="text" id="client-name" name="name" required placeholder="e.g. Maria Lopez" />
+              </div>
+              <div class="form-field">
+                <label for="client-company">Company</label>
+                <input type="text" id="client-company" name="company" required placeholder="e.g. Fat Taco" />
+              </div>
+              <div class="form-field">
+                <label for="client-email">Email</label>
+                <input type="email" id="client-email" name="email" required placeholder="name@company.com" />
+              </div>
+              <div class="form-field">
+                <label for="client-phone">Phone</label>
+                <input type="tel" id="client-phone" name="phone" placeholder="(555) 555-0100" />
+              </div>
+            </div>
+            <div class="clients-form__actions">
+              <button type="submit" class="btn btn-primary">Save client</button>
+              <button type="button" class="btn btn-ghost" data-cancel-form="admin-client-form">Cancel</button>
+            </div>
+          </form>
+
+          <div class="clients-board__list" id="admin-clients-table"></div>
+        </div>
+      </section>
+
+      <section class="admin-panel admin-panel--shipping" id="admin-shipping" data-panel="shipping" hidden>
+        <header class="admin-panel__header">
+          <h1 class="admin-panel__title">Shipping</h1>
+          <p class="admin-panel__lead">Rate shop across carriers and create labels — UPS, FedEx, USPS, and DHL.</p>
+        </header>
+
+        <div class="ship-workspace">
+          <div class="ship-config admin-card">
+            <h2 class="ship-config__title">Shipment details</h2>
+
+            <div class="form-field">
+              <label for="ship-order-select">Order</label>
+              <select id="ship-order-select" name="orderId">
+                <option value="" disabled selected>Select order to ship</option>
+              </select>
+            </div>
+
+            <div class="ship-address-grid">
+              <div class="ship-address">
+                <h3 class="ship-address__heading">Ship from</h3>
+                <p class="ship-address__text">
+                  <strong>PRIME Studio</strong><br />
+                  84-02 Roosevelt Ave<br />
+                  Jackson Heights, NY 11372
+                </p>
+              </div>
+              <div class="ship-address">
+                <h3 class="ship-address__heading">Ship to</h3>
+                <div class="ship-address__fields">
+                  <input type="text" id="ship-to-name" placeholder="Company / name" aria-label="Ship to name" />
+                  <input type="text" id="ship-to-line1" placeholder="Street address" aria-label="Ship to street" />
+                  <div class="ship-address__row">
+                    <input type="text" id="ship-to-city" placeholder="City" aria-label="Ship to city" />
+                    <input type="text" id="ship-to-state" placeholder="ST" maxlength="2" aria-label="Ship to state" />
+                    <input type="text" id="ship-to-zip" placeholder="ZIP" maxlength="10" aria-label="Ship to ZIP" required />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="ship-package">
+              <h3 class="ship-package__heading">Package</h3>
+              <div class="ship-package__grid">
+                <div class="form-field">
+                  <label for="ship-weight">Weight (lbs)</label>
+                  <input type="number" id="ship-weight" min="0.1" step="0.1" value="5" />
+                </div>
+                <div class="form-field">
+                  <label for="ship-length">Length (in)</label>
+                  <input type="number" id="ship-length" min="1" value="12" />
+                </div>
+                <div class="form-field">
+                  <label for="ship-width">Width (in)</label>
+                  <input type="number" id="ship-width" min="1" value="10" />
+                </div>
+                <div class="form-field">
+                  <label for="ship-height">Height (in)</label>
+                  <input type="number" id="ship-height" min="1" value="4" />
+                </div>
+              </div>
+            </div>
+
+            <div id="ship-simulator" class="ship-simulator-wrap" aria-label="Shipment presets and estimates"></div>
+
+            <button type="button" class="btn btn-primary btn-full" id="ship-get-rates-btn">Get rates</button>
+          </div>
+
+          <div class="ship-rates-panel admin-card">
+            <header class="ship-rates-panel__header">
+              <div>
+                <h2 class="ship-rates-panel__title">Compare rates</h2>
+                <p class="ship-rates-panel__summary" id="ship-rates-summary"></p>
+              </div>
+              <div class="ship-rates-panel__tools">
+                <label class="ship-rates-panel__sort">
+                  <span class="visually-hidden">Sort rates by</span>
+                  <select id="ship-rate-sort">
+                    <option value="price">Best price</option>
+                    <option value="speed">Fastest</option>
+                  </select>
+                </label>
+                <button type="button" class="btn btn-primary" id="ship-create-label-btn" disabled>Create label</button>
+              </div>
+            </header>
+            <div class="ship-carrier-strip" aria-label="Supported carriers">
+              <span class="ship-carrier-strip__item ship-carrier-strip__item--ups">
+                <img class="ship-carrier-strip__logo" src="data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='UTF-8'%20standalone='no'?%3e%3csvg%20xmlns:rdf='http://www.w3.org/1999/02/22-rdf-syntax-ns%23'%20xmlns='http://www.w3.org/2000/svg'%20xml:space='preserve'%20height='61.979'%20viewBox='0%200%2052.242191%2061.978519'%20width='52.242'%20version='1.1'%20xmlns:cc='http://creativecommons.org/ns%23'%20xmlns:dc='http://purl.org/dc/elements/1.1/'%3e%3cg%20transform='matrix(1.25%200%200%20-1.25%20-47.372%20728.76)'%3e%3cg%20transform='translate(.36060%20.36060)'%3e%3cpath%20d='m38.962%20567.66%200.17739-20.134%204.5235-5.5879%2013.571-7.1844%2016.675%208.1601%203.4592%208.2488-0.35478%2026.698-12.595%200.35478-13.127-2.1287-11.974-6.9183z'%20fill-rule='evenodd'%20fill='%23301506'/%3e%3cpath%20d='m25.619%200c-9.881%200-18.5%201.913-25.619%205.6855v30.16c0%206.3462%202.3845%2011.653%206.8945%2015.35%204.1875%203.435%2017.138%209.0957%2018.725%209.7832%201.505-0.655%2014.609-6.4032%2018.73-9.7832%204.5075-3.695%206.8926-9.0034%206.8926-15.35v-30.16c-7.12-3.773-15.739-5.686-25.624-5.686zm14.631%205.8398c2.9466%200.038525%205.8399%200.22055%208.6367%200.48047v29.525c0%205.6738-2.0588%2010.257-6.0312%2013.529-3.5488%202.9225-14.25%207.717-17.236%209.0332-3.026-1.334-13.754-6.189-17.239-9.032-3.9489-3.216-6.0275-7.908-6.0275-13.529v-17.252c11.348-10.407%2025.128-12.921%2037.896-12.754zm-13.963%2013.748c-2.4312%200-4.3928%200.54344-6.0078%201.5859v29.049h4.459v-9.3848c0.445%200.13125%201.0909%200.25391%202.0059%200.25391%204.9462%200%207.7891-4.4588%207.7891-10.969%200-6.4975-2.9273-10.535-8.2461-10.535zm15.236%200c-2.9325%200.085-5.9992%202.2093-5.9805%205.8105%200.0075%202.3712%200.66484%204.1445%204.3398%206.3008%201.9612%201.1512%202.7514%201.9098%202.7852%203.3086%200.0375%201.555-1.0369%202.4926-2.6719%202.4863-1.4225-0.01125-3.123-0.8007-4.2617-1.8145v4.1035c1.3962%200.8325%203.1384%201.3828%204.8984%201.3828%204.405%200%206.372-3.1116%206.457-5.9629%200.08375-2.5988-0.63438-4.5652-4.3594-6.7539-1.6625-0.975-2.9754-1.6158-2.9316-3.2383%200.04375-1.5838%201.3586-2.1402%202.6211-2.1289%201.5575%200.01375%203.0641%200.87633%203.9941%201.8301v-3.875c-0.78375-0.60375-2.4431-1.5242-4.8906-1.4492zm-36.893%200.45117v14.012c0%204.7238%202.2345%207.1152%206.6445%207.1152%202.7288%200%205.0143-0.63156%206.7168-1.7891v-19.338h-4.4492v16.801c-0.485%200.3325-1.2044%200.54492-2.1094%200.54492-2.0425%200-2.3477-1.873-2.3477-3.1367v-14.209h-4.4551zm21.687%203.1387c2.5862%200%203.6582%202.0648%203.6582%207.0586%200.000001%204.8725-1.226%207.2266-3.791%207.2266-0.60375%200-1.1285-0.14953-1.4473-0.26953v-13.693c0.36125-0.18%200.97508-0.32227%201.5801-0.32227z'%20transform='matrix(.8%200%200%20-.8%2037.897%20582.21)'%20fill='%23fab80a'/%3e%3c/g%3e%3c/g%3e%3c/svg%3e" alt="UPS" width="32" height="32" loading="lazy" />
+              </span>
+              <span class="ship-carrier-strip__item ship-carrier-strip__item--fedex">
+                <img class="ship-carrier-strip__logo" src="data:image/svg+xml,%3csvg%20viewBox='0%200%202953%201082'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='m1710%200v150h-220v100h220v140h-220v140h220v150h-380v-680zm200%20680h-200l190-220-190-210h200l100%20100%2090-100h200l-200%20210%20200%20220h-210l-90-110z'%20fill='%23f60'/%3e%3cpath%20d='m2836%20849%201%2025c12-20%2030-29%2055-29%2046%200%2061%2024%2061%2067v107h-21v-99c0-31-7-58-43-58-38%200-51%2034-51%2067v90h-21v-120c0-16%200-34-1-50zm-139%20174c-51%200-79-40-79-89s28-89%2079-89c52%200%2080%2040%2080%2089s-28%2089-80%2089zm0-15c41%200%2058-37%2058-74s-17-74-58-74c-40%200-57%2037-57%2074s17%2074%2057%2074zm-143-207v-25h25v25zm2%20218v-170h21v170zm-52%204c-24%200-36-14-36-39v-119h-27v-16h27v-35l21-9v44h38v16h-38v110c0%2024%204%2031%2021%2031%207%200%2015-2%2018-4v17c-7%202-13%204-24%204zm-104-4c-1-8-2-14-2-23-13%2020-30%2027-57%2027-31%200-59-16-59-50%200-49%2052-57%2094-57%208%200%2014%201%2019%201v-13c0-29-11-44-41-44-22%200-38%209-40%2033h-21c1-37%2032-48%2061-48%2042%200%2062%2011%2062%2053v58c0%2026%201%2042%204%2063zm-5-87h-16c-28%200-75%201-75%2040%200%2024%2019%2036%2041%2036%2034%200%2050-20%2050-60zm-129-68c-34%200-45%2029-45%2059v96h-21v-120c0-17%200-34-1-50h20l2%2024c10-19%2027-28%2049-28h10v21c-5-1-9-2-14-2zm-186%20159c-51%200-79-40-79-89s28-89%2079-89c52%200%2080%2040%2080%2089s-28%2089-80%2089zm0-15c41%200%2058-37%2058-74s-17-74-58-74c-40%200-57%2037-57%2074s17%2074%2057%2074zm-235%2074h-20v-183c0-17%200-34-1-51h20l1%2026c13-20%2029-30%2055-30%2052%200%2074%2044%2074%2089%200%2046-22%2089-74%2089-24%200-42-9-55-28zm108-149c0-36-15-72-56-72-38%200-52%2032-52%2072%200%2041%2014%2072%2052%2072%2041%200%2056-35%2056-72zm-164-69c-33%200-45%2029-45%2059v96h-21v-120c0-17%200-34-1-50h20l2%2024c10-19%2027-28%2049-28h10v21c-5-1-9-2-14-2zm-187%20159c-51%200-79-40-79-89s28-89%2079-89c52%200%2080%2040%2080%2089s-28%2089-80%2089zm0-15c41%200%2058-37%2058-74s-17-74-58-74c-40%200-57%2037-57%2074s17%2074%2057%2074zm-181-4c25%200%2052-14%2057-40h24c-9%2037-41%2058-81%2058-74%200-104-57-104-125%200-69%2030-126%20104-126%2040%200%2072%2021%2081%2058h-24c-5-25-32-40-57-40-60%200-81%2056-81%20108s21%20107%2081%20107zm-247-1004v278h-1c-35-40-79-54-131-54-104%200-183%2071-210%20165-32-104-113-167-234-167-98%200-175%2043-215%20115v-89h-203v-97h221v-151h-401v679h180v-285h180c-5%2021-8%2043-8%2067%200%20141%20108%20241%20246%20241%20116%200%20193-55%20233-154h-154c-21%2030-37%2039-79%2039-48%200-90-43-90-93h315c13%20113%20101%20210%20221%20210%2052%200%20100-26%20129-69h1v44h159v-679zm-661%20396c10-43%2043-72%2085-72%2046%200%2078%2028%2086%2072zm565%20180c-59%200-95-55-95-112%200-61%2032-119%2095-119%2066%200%2092%2058%2092%20119%200%2058-28%20112-92%20112z'%20fill='%23652c8f'/%3e%3c/svg%3e" alt="FedEx" width="72" height="26" loading="lazy" />
+              </span>
+              <span class="ship-carrier-strip__item ship-carrier-strip__item--usps">
+                <img class="ship-carrier-strip__logo" src="/assets/usps-BSspW3Ne.svg" alt="USPS" width="88" height="16" loading="lazy" />
+              </span>
+              <span class="ship-carrier-strip__item ship-carrier-strip__item--dhl">
+                <img class="ship-carrier-strip__logo" src="data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='UTF-8'%20standalone='no'?%3e%3csvg%20xmlns:dc='http://purl.org/dc/elements/1.1/'%20xmlns:cc='http://creativecommons.org/ns%23'%20xmlns:rdf='http://www.w3.org/1999/02/22-rdf-syntax-ns%23'%20xmlns:svg='http://www.w3.org/2000/svg'%20xmlns='http://www.w3.org/2000/svg'%20xmlns:sodipodi='http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd'%20xmlns:inkscape='http://www.inkscape.org/namespaces/inkscape'%20version='1.0'%20id='Ebene_1'%20width='175.748'%20height='38.785999'%20viewBox='0%200%20175.748%2038.786'%20overflow='visible'%20enable-background='new%200%200%20175.748%2038.786'%20xml:space='preserve'%20sodipodi:docname='DHL_Logo.svg'%20inkscape:version='1.0.2%20(e86c870879,%202021-01-15,%20custom)'%3e%3cmetadata%20id='metadata11'%3e%3crdf:RDF%3e%3ccc:Work%20rdf:about=''%3e%3cdc:format%3eimage/svg+xml%3c/dc:format%3e%3cdc:type%20rdf:resource='http://purl.org/dc/dcmitype/StillImage'%20/%3e%3cdc:title%3e%3c/dc:title%3e%3c/cc:Work%3e%3c/rdf:RDF%3e%3c/metadata%3e%3cdefs%20id='defs9'%20/%3e%3csodipodi:namedview%20pagecolor='%23ffffff'%20bordercolor='%23666666'%20borderopacity='1'%20objecttolerance='10'%20gridtolerance='10'%20guidetolerance='10'%20inkscape:pageopacity='0'%20inkscape:pageshadow='2'%20inkscape:window-width='1680'%20inkscape:window-height='988'%20id='namedview7'%20showgrid='false'%20fit-margin-top='0'%20fit-margin-left='0'%20fit-margin-right='0'%20fit-margin-bottom='0'%20inkscape:zoom='2'%20inkscape:cx='117.60352'%20inkscape:cy='-18.612463'%20inkscape:window-x='-8'%20inkscape:window-y='-8'%20inkscape:window-maximized='1'%20inkscape:current-layer='Ebene_1'%20/%3e%3cpolygon%20fill='%23fecc00'%20points='0,38.786%200,0%20175.748,0%20175.748,38.786%20'%20id='polygon2'%20/%3e%3cpath%20fill='%23d50029'%20d='m%2056.665,16.206%20c%20-0.768,1.04%20-2.053,2.848%20-2.835,3.904%20-0.397,0.537%20-1.114,1.512%201.263,1.512%202.515,0%2012.515,0%2012.515,0%200,0%202.017,-2.744%203.708,-5.039%202.3,-3.122%200.199,-9.618%20-8.024,-9.618%20-7.36,0%20-32.384,0%20-32.384,0%20l%20-5.615,7.629%20c%200,0%2029.109,0%2030.603,0%201.545,0%201.524,0.588%200.769,1.612%20z%20m%20-9.194,7.298%20c%20-2.377,0%20-1.66,-0.977%20-1.263,-1.514%200.782,-1.056%202.088,-2.845%202.856,-3.885%200.756,-1.024%200.776,-1.612%20-0.771,-1.612%20-1.493,0%20-13.996,0%20-13.996,0%20L%2023.02,31.819%20c%200,0%2020.141,0%2027.501,0%209.083,0%2014.14,-6.178%2015.699,-8.314%200,-10e-4%20-16.235,-10e-4%20-18.749,-10e-4%20z%20m%2017.89,8.315%20h%2016.133%20l%206.116,-8.316%20-16.131,0.002%20c%20-0.005,-10e-4%20-6.118,8.314%20-6.118,8.314%20z%20m%2041.625,-24.854%20-6.188,8.405%20h%20-7.2%20L%2099.783,6.965%20H%2083.655%20l%20-10.79,14.657%20h%2039.46%20L%20123.112,6.965%20Z%20M%2088.694,31.819%20h%2016.127%20l%206.119,-8.314%20H%2094.813%20c%20-0.006,-10e-4%20-6.119,8.314%20-6.119,8.314%20z%20M%200,26.784%20v%201.766%20h%2022.468%20l%201.298,-1.766%20z%20m%2026.181,-3.28%20H%200%20v%201.764%20H%2024.88%20Z%20M%200,31.819%20h%2020.061%20l%201.292,-1.756%20H%200%20Z%20m%20152.072,-3.27%20h%2023.676%20v%20-1.766%20h%20-22.376%20z%20m%20-2.405,3.27%20h%2026.081%20v%20-1.756%20h%20-24.79%20z%20m%206.116,-8.315%20-1.297,1.766%20h%2021.262%20V%2023.504%20Z%20M%20134.659,21.622%20145.448,6.965%20h%20-17.081%20c%20-0.006,0%20-10.797,14.657%20-10.797,14.657%20z%20m%20-18.472,1.882%20c%200,0%20-1.179,1.611%20-1.752,2.387%20-2.025,2.736%20-0.234,5.928%206.376,5.928%207.636,0%2025.901,0%2025.901,0%20l%206.119,-8.314%20h%20-36.644%20z'%20id='path4'%20/%3e%3c/svg%3e" alt="DHL" width="64" height="14" loading="lazy" />
+              </span>
+            </div>
+            <div class="ship-sim-toolbar" id="ship-sim-toolbar" hidden></div>
+            <div class="ship-rates-list is-simulator-mode" id="ship-rates-list" role="listbox" aria-label="Shipping rates"></div>
+          </div>
+        </div>
+
+        <div class="ship-label-preview" id="ship-label-preview" hidden></div>
+        <div class="ship-label-modal" id="ship-label-modal" hidden aria-hidden="true">
+          <div class="ship-label-modal__backdrop" data-close-label-modal></div>
+          <div class="ship-label-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="ship-label-modal-title">
+            <div id="ship-label-modal-content"></div>
+          </div>
+        </div>
+
+        <section class="ship-history admin-card" aria-labelledby="ship-history-heading">
+          <h2 class="admin-card__title" id="ship-history-heading">Recent labels</h2>
+          <div class="admin-table-wrap" id="admin-shipping-table"></div>
+        </section>
+      </section>
+
+      <section class="admin-panel" id="admin-messages" data-panel="messages" hidden>
+        <header class="admin-panel__header">
+          <h1 class="admin-panel__title">Messages</h1>
+          <p class="admin-panel__lead">Connect communication channels and manage all customer conversations in one place.</p>
+        </header>
+
+        <section class="msg-channels" aria-labelledby="msg-channels-heading">
+          <header class="msg-channels__header">
+            <h2 id="msg-channels-heading" class="msg-channels__title">Channel integrations</h2>
+            <p class="msg-channels__lead">Configure API connections for WhatsApp, email, SMS, and internal team chat.</p>
+          </header>
+          <div class="msg-channels__grid" id="admin-channels-grid" aria-label="Communication channel integrations"></div>
+        </section>
+
+        <section class="msg-inbox" aria-labelledby="msg-inbox-heading">
+          <h2 id="msg-inbox-heading" class="msg-inbox__title">Inbox</h2>
+          <div class="admin-messages">
+            <div class="admin-messages__list-wrap admin-card">
+              <ul class="admin-messages__list" id="admin-messages-list" aria-label="Message inbox"></ul>
+            </div>
+            <div class="admin-messages__detail admin-card" id="admin-message-detail">
+              <p class="admin-empty">Select a message to read.</p>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+  </div>
+
+</body>
+</html>

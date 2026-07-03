@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 200" width="350" height="200" role="img" aria-label="Referral business card">
+  <defs>
+    <linearGradient id="ref-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#431407"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+  </defs>
+  <rect width="350" height="200" rx="10" fill="url(#ref-bg)"/>
+  <text x="24" y="44" fill="#ffedd5" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700">Luna Bloom Boutique</text>
+  <text x="24" y="98" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700">Refer a Friend</text>
+  <text x="24" y="128" fill="#fed7aa" font-family="Inter, Arial, sans-serif" font-size="14">15% off your first visit</text>
+  <text x="24" y="172" fill="#fdba74" font-family="Inter, Arial, sans-serif" font-size="11">lunabloom.com/referral</text>
+</svg>

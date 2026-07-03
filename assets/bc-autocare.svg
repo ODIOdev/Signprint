@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 200" width="350" height="200" role="img" aria-label="Auto care business card">
+  <defs>
+    <linearGradient id="auto-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14532d"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+  </defs>
+  <rect width="350" height="200" rx="10" fill="url(#auto-bg)"/>
+  <text x="24" y="46" fill="#dcfce7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700">Precision Auto Care</text>
+  <text x="24" y="112" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700">Mike Torres</text>
+  <text x="24" y="136" fill="#bbf7d0" font-family="Inter, Arial, sans-serif" font-size="13">Service Manager</text>
+  <text x="24" y="172" fill="#86efac" font-family="Inter, Arial, sans-serif" font-size="11">(555) 891-2200 · precisionauto.co</text>
+</svg>

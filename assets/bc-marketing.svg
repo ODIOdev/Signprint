@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 200" width="350" height="200" role="img" aria-label="Marketing specialist business card">
+  <defs>
+    <linearGradient id="mkt-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a5f"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="350" height="200" rx="10" fill="url(#mkt-bg)"/>
+  <rect x="24" y="24" width="48" height="48" rx="8" fill="#fff" opacity="0.15"/>
+  <text x="84" y="52" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">Red &amp; Blue Marketing</text>
+  <text x="24" y="118" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700">Alex Rivera</text>
+  <text x="24" y="142" fill="#dbeafe" font-family="Inter, Arial, sans-serif" font-size="13">Marketing Specialist</text>
+  <text x="24" y="172" fill="#bfdbfe" font-family="Inter, Arial, sans-serif" font-size="11">alex@marketing.co · (555) 234-5678</text>
+</svg>

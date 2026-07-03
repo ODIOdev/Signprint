@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 200" width="350" height="200" role="img" aria-label="Spa wellness business card">
+  <defs>
+    <linearGradient id="spa-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#831843"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="350" height="200" rx="10" fill="url(#spa-bg)"/>
+  <circle cx="300" cy="40" r="28" fill="#fff" opacity="0.12"/>
+  <text x="24" y="48" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700">Serene Glow Spa</text>
+  <text x="24" y="112" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="700">Emily Chen</text>
+  <text x="24" y="136" fill="#fce7f3" font-family="Inter, Arial, sans-serif" font-size="13">Wellness Director</text>
+  <text x="24" y="172" fill="#fbcfe8" font-family="Inter, Arial, sans-serif" font-size="11">hello@sereneglow.com · sereneglow.com</text>
+</svg>

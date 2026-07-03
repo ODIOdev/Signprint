@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | PRIME Studio</title>
+  <link rel="stylesheet" href="design-system/tokens.css?v=8" />
+  <link rel="stylesheet" href="design-system/components.css?v=80" />
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <button class="btn-icon mobile-toggle" id="menu-toggle" aria-label="Open navigation menu">☰</button>
+
+      <a href="/" class="logo logo--text" aria-label="PRIME Studio home">
+        <span class="logo__icon" aria-hidden="true">
+          <svg class="logo__cmyk" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="">
+            <rect x="2" y="2" width="16" height="16" fill="#00AEEF" />
+            <rect x="14" y="2" width="16" height="16" fill="#EC008C" />
+            <rect x="2" y="14" width="16" height="16" fill="#FFF200" />
+            <rect x="14" y="14" width="16" height="16" fill="#1A1A1A" />
+          </svg>
+        </span>
+        <span class="logo__text">PRIME<span class="logo-accent">Studio</span></span>
+      </a>
+
+      <nav class="header-nav-wrap" aria-label="Main navigation">
+        <ul class="header-nav">
+          <li class="nav-item"><a href="/" class="nav-link">Home</a></li>
+          <li class="nav-item has-dropdown">
+            <a href="#" class="nav-link nav-link--dropdown" aria-haspopup="true" aria-expanded="false">Signs &amp; Banners</a>
+            <div class="mega-menu" role="menu">
+              <div class="container mega-menu__inner">
+                <div class="mega-menu__column">
+                  <h4>Printing</h4>
+                  <ul>
+                    <li><a href="/business-cards.html">Business Cards</a></li>
+                    <li><a href="/flyers.html">Flyers</a></li>
+                    <li><a href="/posters.html">Posters</a></li>
+                  </ul>
+                </div>
+                <div class="mega-menu__column">
+                  <h4>Plastic Signs</h4>
+                  <ul>
+                    <li><a href="/services.html">Acrylic Signs</a></li>
+                    <li><a href="/services.html">Foam Board Signs</a></li>
+                    <li><a href="/services.html">Yard Signs</a></li>
+                  </ul>
+                </div>
+                <div class="mega-menu__column">
+                  <h4>Metal Signs</h4>
+                  <ul>
+                    <li><a href="/services.html">Aluminum Signs</a></li>
+                    <li><a href="/services.html">Dibond Signs</a></li>
+                    <li><a href="/services.html">Parking Signs</a></li>
+                  </ul>
+                </div>
+                <div class="mega-menu__column">
+                  <h4>Banners</h4>
+                  <ul>
+                    <li><a href="/services.html">Vinyl Banners</a></li>
+                    <li><a href="/services.html">Mesh Banners</a></li>
+                    <li><a href="/services.html">Feather Flags</a></li>
+                  </ul>
+                </div>
+                <div class="mega-menu__featured">
+                  <h4>Featured</h4>
+                  <a href="/services.html" class="mega-menu__featured-card">
+                    <div class="mega-menu__featured-image">
+                      <img src="assets/hero-signs-fat-taco.jpg" alt="Custom marquee sign" width="200" height="200" loading="lazy" />
+                    </div>
+                    <p class="mega-menu__featured-title">Custom Marquee Signs</p>
+                    <span class="mega-menu__featured-link">Get a quote →</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item"><a href="/services.html" class="nav-link">Services</a></li>
+          <li class="nav-item"><a href="/contact.html" class="nav-link is-active" aria-current="page">Contact</a></li>
+          <li class="nav-item"><a href="https://wrap-studio-alpha.vercel.app?_vercel_share=qvfJNllshATVs3GmodUROvQD8q1cGV35" class="nav-link" target="_blank" rel="noopener noreferrer">Wrap Studio</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <span class="header-phone">Need Help? <a href="tel:+13477180866">+1 347-718-0866</a></span>
+        <a href="/services.html#quote-form" class="btn btn-primary btn-thin">Get a Quote</a>
+        <a href="#" class="btn btn-ghost">Sign In</a>
+        <button type="button" class="btn-icon" data-search-open aria-label="Search">🔍</button>
+        <button class="btn-icon cart-btn" aria-label="Cart">
+          🛒
+          <span class="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-overlay" id="mobile-overlay"></div>
+  <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <div class="mobile-drawer__header">
+      <a href="/" class="logo logo--text logo--mobile" aria-label="PRIME Studio home">
+        <span class="logo__icon" aria-hidden="true">
+          <svg class="logo__cmyk" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="">
+            <rect x="2" y="2" width="16" height="16" fill="#00AEEF" />
+            <rect x="14" y="2" width="16" height="16" fill="#EC008C" />
+            <rect x="2" y="14" width="16" height="16" fill="#FFF200" />
+            <rect x="14" y="14" width="16" height="16" fill="#1A1A1A" />
+          </svg>
+        </span>
+        <span class="logo__text">PRIME<span class="logo-accent">Studio</span></span>
+      </a>
+      <button class="btn-icon" data-close-menu aria-label="Close menu">✕</button>
+    </div>
+    <ul class="mobile-drawer__links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/services.html">Services</a></li>
+      <li><a href="/contact.html">Contact</a></li>
+      <li><a href="/services.html#quote-form">Get a Quote</a></li>
+      <li><a href="#">Sign In</a></li>
+    </ul>
+  </nav>
+
+  <main class="contact-page">
+    <div class="container">
+      <header class="contact-page__header">
+        <h1 class="contact-page__title">Contact Us</h1>
+        <p class="contact-page__lead">Questions about signage, printing, or an order? Our team is ready to help.</p>
+      </header>
+
+      <div class="contact-grid">
+        <article class="contact-card contact-card--form">
+          <header class="contact-card__head">
+            <h2 class="contact-card__head-title">Send a message</h2>
+            <p class="contact-card__head-lead">Tell us what you need — we reply within one business day.</p>
+          </header>
+
+          <div class="contact-card__channels" aria-label="Contact information">
+            <a href="tel:+13477180866" class="contact-channel">
+              <span class="contact-channel__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <span class="contact-channel__body">
+                <span class="contact-channel__label">Phone</span>
+                <span class="contact-channel__value">+1 347-718-0866</span>
+              </span>
+            </a>
+            <a href="mailto:support@signprint.com" class="contact-channel">
+              <span class="contact-channel__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </span>
+              <span class="contact-channel__body">
+                <span class="contact-channel__label">Email</span>
+                <span class="contact-channel__value">support@signprint.com</span>
+              </span>
+            </a>
+            <div class="contact-channel contact-channel--static">
+              <span class="contact-channel__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              </span>
+              <span class="contact-channel__body">
+                <span class="contact-channel__label">Hours</span>
+                <span class="contact-channel__value">Mon–Fri · 9–6 ET</span>
+              </span>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form">
+            <div class="form-row">
+              <div class="form-field">
+                <label for="contact-name">Name</label>
+                <input type="text" id="contact-name" name="name" autocomplete="name" required />
+              </div>
+              <div class="form-field">
+                <label for="contact-email">Email</label>
+                <input type="email" id="contact-email" name="email" autocomplete="email" required />
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="contact-phone">Phone <span class="form-field__optional">(optional)</span></label>
+              <input type="tel" id="contact-phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="(555) 555-5555" />
+            </div>
+            <div class="form-field contact-form__message">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="4" placeholder="Project type, quantity, timeline…" required></textarea>
+            </div>
+            <footer class="contact-form__footer">
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <p class="contact-form__note">Need a formal estimate? <a href="/services.html#quote-form">Use our quote form</a>.</p>
+            </footer>
+          </form>
+        </article>
+
+        <article class="contact-card contact-card--map" aria-labelledby="contact-map-heading">
+          <div class="contact-card__map-frame">
+            <iframe
+              src="https://maps.google.com/maps?q=84-02+Roosevelt+Ave,+Jackson+Heights,+NY+11372&amp;z=15&amp;output=embed"
+              title="PRIME Studio location — 84-02 Roosevelt Ave, Jackson Heights, NY 11372"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <footer class="contact-card__location">
+            <div class="contact-card__location-copy">
+              <h2 class="contact-card__location-title" id="contact-map-heading">Visit our studio</h2>
+              <address class="contact-card__location-address">
+                84-02 Roosevelt Ave, Jackson Heights, NY 11372
+              </address>
+            </div>
+            <a
+              href="https://www.google.com/maps/search/?api=1&amp;query=84-02+Roosevelt+Ave,+Jackson+Heights,+NY+11372"
+              class="contact-card__directions"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Get directions</a>
+          </footer>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="/" class="logo logo--text logo--footer" aria-label="PRIME Studio home">
+          <span class="logo__icon" aria-hidden="true">
+            <svg class="logo__cmyk" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="">
+              <rect x="2" y="2" width="16" height="16" fill="#00AEEF" />
+              <rect x="14" y="2" width="16" height="16" fill="#EC008C" />
+              <rect x="2" y="14" width="16" height="16" fill="#FFF200" />
+              <rect x="14" y="14" width="16" height="16" fill="#1A1A1A" />
+            </svg>
+          </span>
+          <span class="logo__text">PRIME<span class="logo-accent">Studio</span></span>
+        </a>
+        <p>Custom sign making &amp; printing for businesses.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/services.html">Services</a></li>
+          <li><a href="#">Templates</a></li>
+          <li><a href="/contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+13477180866">+1 347-718-0866</a></li>
+          <li><a href="mailto:support@signprint.com">support@signprint.com</a></li>
+        </ul>
+        <a href="/admin.html" class="footer-admin-btn">Admin</a>
+      </div>
+    </div>
+    <div class="container footer-copy">
+      <p>© 2026 PRIME Studio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="/contact.js"></script>
+</body>
+</html>

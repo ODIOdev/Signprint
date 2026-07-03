@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 200" width="350" height="200" role="img" aria-label="Financial advisor business card">
+  <defs>
+    <linearGradient id="fin-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c1917"/>
+      <stop offset="100%" stop-color="#44403c"/>
+    </linearGradient>
+  </defs>
+  <rect width="350" height="200" rx="10" fill="url(#fin-bg)"/>
+  <rect x="260" y="24" width="66" height="4" rx="2" fill="#fbbf24"/>
+  <text x="24" y="46" fill="#d6d3d1" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700">Summit Financial</text>
+  <text x="24" y="112" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">Sarah Mitchell, CFP</text>
+  <text x="24" y="136" fill="#a8a29e" font-family="Inter, Arial, sans-serif" font-size="13">Wealth Advisor</text>
+  <text x="24" y="172" fill="#78716c" font-family="Inter, Arial, sans-serif" font-size="11">sarah@summitfinancial.com</text>
+</svg>

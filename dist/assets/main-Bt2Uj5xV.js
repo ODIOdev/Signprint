@@ -1,0 +1,1 @@
+import{i,a as n}from"./functions-Clh0mhFV.js";/* empty css                   */import{i as o,a as m}from"./search-ui-Ccncv9ZK.js";i();o({openOnAdd:!1});m();document.getElementById("site-header");const e=document.getElementById("menu-toggle"),t=document.getElementById("mobile-drawer"),a=document.getElementById("mobile-overlay");e&&t&&n(e,t,a);

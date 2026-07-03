@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopping Cart | PRIME Studio</title>
+  <script type="module" crossorigin src="/assets/cart-DWDhtif_.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/functions-Clh0mhFV.js">
+  <link rel="modulepreload" crossorigin href="/assets/search-ui-Ccncv9ZK.js">
+  <link rel="stylesheet" crossorigin href="/assets/functions-BHo6SCaV.css">
+  <link rel="stylesheet" crossorigin href="/assets/admin-DhxRlPKs.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <button class="btn-icon mobile-toggle" id="menu-toggle" aria-label="Open navigation menu">☰</button>
+      <a href="/" class="logo logo--text" aria-label="PRIME Studio home">
+        <span class="logo__icon" aria-hidden="true">
+          <svg class="logo__cmyk" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="">
+            <rect x="2" y="2" width="16" height="16" fill="#00AEEF" />
+            <rect x="14" y="2" width="16" height="16" fill="#EC008C" />
+            <rect x="2" y="14" width="16" height="16" fill="#FFF200" />
+            <rect x="14" y="14" width="16" height="16" fill="#1A1A1A" />
+          </svg>
+        </span>
+        <span class="logo__text">PRIME<span class="logo-accent">Studio</span></span>
+      </a>
+      <nav class="header-nav-wrap" aria-label="Main navigation">
+        <ul class="header-nav">
+          <li class="nav-item"><a href="/" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="/business-cards.html" class="nav-link">Business Cards</a></li>
+          <li class="nav-item"><a href="/services.html" class="nav-link">Services</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="/services.html#quote-form" class="btn btn-primary btn-thin">Get a Quote</a>
+        <button type="button" class="btn-icon" data-search-open aria-label="Search">🔍</button>
+        <button class="btn-icon cart-btn" aria-label="Cart">
+          🛒
+          <span class="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-overlay" id="mobile-overlay"></div>
+  <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <div class="mobile-drawer__header">
+      <a href="/" class="logo logo--text logo--mobile">PRIME<span class="logo-accent">Studio</span></a>
+      <button class="btn-icon" data-close-menu aria-label="Close menu">✕</button>
+    </div>
+    <ul class="mobile-drawer__links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/business-cards.html">Business Cards</a></li>
+      <li><a href="/cart.html">Cart</a></li>
+    </ul>
+  </nav>
+
+  <main class="cart-page">
+    <div class="container">
+      <h1 class="cart-page__title">Shopping Cart</h1>
+
+      <div class="cart-page__empty" id="cart-page-empty" hidden>
+        <p>Your cart is empty.</p>
+        <a href="/business-cards.html" class="btn btn-primary">Shop Business Cards</a>
+      </div>
+
+      <div class="cart-page__layout" id="cart-page-layout" hidden>
+        <section class="cart-page__items-wrap" aria-label="Cart items">
+          <div class="cart-page__headings">
+            <span>Product</span>
+            <span>Quantity</span>
+            <span>Price</span>
+            <span></span>
+          </div>
+          <div id="cart-page-items"></div>
+        </section>
+
+        <aside class="cart-summary">
+          <h2 class="cart-summary__title">Order Summary</h2>
+          <div class="cart-summary__row">
+            <span>Subtotal</span>
+            <strong id="cart-page-subtotal">$0.00</strong>
+          </div>
+          <p class="cart-summary__note">Shipping and taxes calculated at checkout.</p>
+          <button type="button" class="btn btn-primary btn-full" id="cart-checkout-btn">Proceed to Checkout</button>
+          <button type="button" class="btn btn-outline btn-full" id="cart-clear-btn">Clear Cart</button>
+          <a href="/business-cards.html" class="btn btn-ghost btn-full">Continue Shopping</a>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="/" class="logo logo--text logo--footer" aria-label="PRIME Studio home">
+          <span class="logo__icon" aria-hidden="true">
+            <svg class="logo__cmyk" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="">
+              <rect x="2" y="2" width="16" height="16" fill="#00AEEF" />
+              <rect x="14" y="2" width="16" height="16" fill="#EC008C" />
+              <rect x="2" y="14" width="16" height="16" fill="#FFF200" />
+              <rect x="14" y="14" width="16" height="16" fill="#1A1A1A" />
+            </svg>
+          </span>
+          <span class="logo__text">PRIME<span class="logo-accent">Studio</span></span>
+        </a>
+        <p>Custom sign making &amp; printing for businesses.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/services.html">Services</a></li>
+          <li><a href="#">Templates</a></li>
+          <li><a href="/contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+13477180866">+1 347-718-0866</a></li>
+          <li><a href="mailto:support@signprint.com">support@signprint.com</a></li>
+        </ul>
+        <a href="/admin.html" class="footer-admin-btn">Admin</a>
+      </div>
+    </div>
+    <div class="container footer-copy">
+      <p>© 2026 PRIME Studio. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
